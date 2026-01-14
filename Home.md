@@ -59,7 +59,7 @@ rl)
 
 ### The above results were used to make the following presentation:
 
-[Cyclistic powerpoint](url)
+[Cyclistic presentation](https://docs.google.com/presentation/d/1I8duFguO9XIB3JbE_bP3LERQi1GsgAJlILHtDisNCLA/edit?usp=sharing)
 
 ### As well as the report that is on the readme page but can also be found here:
 
